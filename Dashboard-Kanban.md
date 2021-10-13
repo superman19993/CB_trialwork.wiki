@@ -34,3 +34,10 @@
 |**#1**| Button Add to add card for collumn|
 |**#2**| Button Cancle to cancle add card for collumn|
 
+# Update card
+![](https://scontent.xx.fbcdn.net/v/t1.15752-9/p403x403/245089364_3124737577762638_3389268949481393046_n.png?_nc_cat=106&ccb=1-5&_nc_sid=aee45a&_nc_ohc=gHLg8u80RVsAX_FdQuB&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=2f5d93d8d4e94b9c316f8af014fb3a39&oe=618B6425)
+| # | Description                |
+|---|----------------------------|
+|**#1**| Button Update to Update card for collumn|
+|**#2**| Button Cancle to cancle Update card for collumn|
+
