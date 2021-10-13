@@ -1,0 +1,26 @@
+# Collumns and Cards
+![](https://scontent.xx.fbcdn.net/v/t1.15752-9/p403x403/245491971_841000859920011_7812746114289498103_n.png?_nc_cat=107&ccb=1-5&_nc_sid=aee45a&_nc_ohc=-nXfcl9Fx4sAX-pPGZt&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=a125407ddef110c84f326be32dce4fea&oe=618D6420)
+
+| # | Description                |
+|---|----------------------------|
+|**#1**| Button + to open form add new card in collums|
+|**#2**| Button X in Collumn to delete Collumn|
+|**#3**| Button X in Card to delete card|
+
+# Add card
+![](https://scontent.xx.fbcdn.net/v/t1.15752-9/s480x480/245387426_175584658066466_777799827936286413_n.png?_nc_cat=108&ccb=1-5&_nc_sid=aee45a&_nc_ohc=2aLjuDDSujkAX_lt38T&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=d606f10bc0c379edd6b871cd5edac6e3&oe=618D8087)
+
+| # | Description                |
+|---|----------------------------|
+|**#1**| Button Add to add new card in collums|
+|**#2**| Button - in Collumn to hide form card Collumn|
+
+# Comfirm delete card or collumn
+
+![](https://scontent.xx.fbcdn.net/v/t1.15752-9/p403x403/245496916_960676474796344_3655980101398636376_n.png?_nc_cat=110&ccb=1-5&_nc_sid=aee45a&_nc_ohc=LlUrd3Ekw2gAX-eoPHt&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=62bc14424cf17719445c3437e7ba23f2&oe=618DD8BE)
+
+| # | Description                |
+|---|----------------------------|
+|**#1**| Button Delete to delete card or collumn|
+|**#2**| Button Cancle to cancle delete card or collumn|
+
