@@ -24,3 +24,10 @@
 |**#1**| Button Delete to delete card or collumn|
 |**#2**| Button Cancle to cancle delete card or collumn|
 
+# Create collumn
+![](https://scontent.xx.fbcdn.net/v/t1.15752-9/s843x403/243053899_299820858315739_3769299564885798184_n.png?_nc_cat=110&ccb=1-5&_nc_sid=aee45a&_nc_ohc=6OrJ7f5hXfsAX85nMFy&_nc_ad=z-m&_nc_cid=0&_nc_ht=scontent.xx&oh=90eaff1e6e81f21f02c92a6bdf74bc08&oe=618C085A)
+| # | Description                |
+|---|----------------------------|
+|**#1**| Button Add to add card for collumn|
+|**#2**| Button Cancle to cancle add card for collumn|
+
