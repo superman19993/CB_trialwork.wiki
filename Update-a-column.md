@@ -45,4 +45,4 @@ or
 | Response Code | Description |
 | -----          |    -----    |
 | 200 OK      | Create successfully      |
-| 400 Bad Request | Create error |
+| 400 Bad Request | Update error |
