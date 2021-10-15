@@ -7,6 +7,7 @@
     * [[Get all columns | Get all columns. ]]
   * Card
     * [[Create a new card | Create new card]]
+    * [[Get all cards  |  Get all cards.]]
     * [[Update a card | Update a card]]
     * [[Delete a card | Delete a card]]
 
