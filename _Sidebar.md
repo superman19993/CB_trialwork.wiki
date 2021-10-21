@@ -2,6 +2,10 @@
     * [[Dashboard | Dashboard Kanban]] (Homepage)
     * [[Login | Login]]
 * Backend
+  * User
+    * [[Login user | Login user ]]
+    * [[Register user | Register user ]]
+    * [[Logout user | Logout user]]
   * Column
     * [[Create new column | Create new column ]]
     * [[Get all columns | Get all columns. ]]
@@ -18,7 +22,6 @@
     * [[Get all checklists in a card | Read checklists in a card]]
     * [[Update a checklist | Update checklist]]
     * [[Delete a checklist | Delete a checklist]]
-
   * Workspace
     * [[get all workspaces | get all workspaces]]
     * [[Create new workspace  | Create new workspace]]
