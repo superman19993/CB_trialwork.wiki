@@ -19,3 +19,9 @@
     * [[Update a checklist | Update checklist]]
     * [[Delete a checklist | Delete a checklist]]
 
+  * Workspace
+    * [[get all workspaces | get all workspaces]]
+    * [[Create new workspace  | Create new workspace]]
+    * [[Update workspace | Update workspace]]
+    * [[Delete workspace  | Delete workspace ]]
+
