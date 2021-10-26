@@ -6,6 +6,10 @@
     * [[Login user | Login user ]]
     * [[Register user | Register user ]]
     * [[Logout user | Logout user]]
+    * [[Get users by workspace id | Get users by workspace id]]
+    * [[Get users by card id | Get users by card id]]
+    * [[Add a user to card | Add a user to card]]
+    * [[Add a user to workspace | Add a user to workspace]]
   * Column
     * [[Create new column | Create new column ]]
     * [[Get all columns | Get all columns. ]]
