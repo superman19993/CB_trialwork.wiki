@@ -20,6 +20,7 @@
     * [[Get all cards  |  Get all cards.]]
     * [[Update a card | Update a card]]
     * [[Delete a card | Delete a card]]
+    * [[Change column of a card | Change column of a card]]
   * Checklist
     * [[Create a checklist | Create a checklist]]
     * [[Get all checklists  |  Read all checklists]]
@@ -31,4 +32,8 @@
     * [[Create new workspace  | Create new workspace]]
     * [[Update workspace | Update workspace]]
     * [[Delete workspace  | Delete workspace ]]
+  * Comment
+    * [[Create a new comment | Create a new comment]]
+    * [[Get comments in a card  | Get comments in a card]]
+    * [[Delete a comment | Delete a comment]]
 
